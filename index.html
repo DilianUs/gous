@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="¡GO GO GO!">
+<meta property="og:description" content="Mira cómo se llena la pantalla.">
+<meta property="og:image" content="url-de-una-imagen.jpg">
+    <title>GO GO GO!</title>
+    <style>
+        body {
+            background-color: black;
+            color: #00FF00; /* Verde neón */
+            font-family: 'Courier New', Courier, monospace;
+            word-wrap: break-word;
+            overflow-x: hidden;
+            margin: 20px;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        span {
+            margin-right: 10px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div id="container"></div>
+
+    <script>
+        const container = document.getElementById('container');
+        
+        function addGo() {
+            const span = document.createElement('span');
+            span.innerText = 'GO';
+            container.appendChild(span);
+            
+            // Desplazar automáticamente hacia abajo
+            window.scrollTo(0, document.body.scrollHeight);
+        }
+
+        // Ejecutar cada 50ms (puedes cambiar este número)
+        setInterval(addGo, 50);
+    </script>
+</body>
+</html>
